@@ -9,12 +9,14 @@
 * Users can access all their posts from their profile page
 * Users can edit their post
 * Users can delete the post if they lose too much karma
+* Other users can upvote and downvote the post once
 
 ## CRUD for Comments
 * Users can comment under anyone’s post
 * Users can access all their comments under their profile page
 * Users can edit their comment
 * Users can delete their comments
+* Other users can upvote and downvote the post once
 
 ## Search bar
 * Users can search for communities
