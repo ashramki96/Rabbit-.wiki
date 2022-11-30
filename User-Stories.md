@@ -38,15 +38,15 @@ So that I can easily log out to keep my information secure.
 
 ### Create a Post
 
-As a user, I want to be able to make a post under a subreddit so people can interact with it. When I’m on the /create-post page: I can create and submit a text and/or image post to a subreddit
+As a user, I want to be able to make a post under a subreddit so people can interact with it. When I’m on the /createpost page: I can create and submit a text and/or image post to a subreddit
 
 ### Viewing Posts
 
-As a user, I want to be able to view all my posts to stay on top of the replies I’m getting. If I navigate to /myprofile/posts page, I should be able to see all my posts and then click on my post of choice
+As a user, I want to be able to view all my posts to stay on top of the replies I’m getting. If I navigate to /myprofile page, I should be able to see all my posts and then click on my post of choice
 
 ### Updating Posts
 
-As a user, I want to be able to edit my post to fix typos or add additional information. If I click on the update button on the post page, a modal will pop up that will allow me to update the text in the post.
+As a user, I want to be able to edit my post to fix typos or add additional information. If I click on the update button on the post page, a text box will pop up that will allow me to update the text in the post.
 
 ### Delete Posts
 
@@ -66,7 +66,7 @@ As a user, I want to be able to view all my comments under a post to see if othe
 
 ### Update comment
 
-As a user that has left a comment on a post, I need to be able to clarify my opinion if it gets too many downvotes. When I navigate to my comment, a button will be conditionally rendered that opens a modal that will allow me to edit my comment
+As a user that has left a comment on a post, I need to be able to clarify my opinion if it gets too many downvotes. When I navigate to my comment, a button will be conditionally rendered that opens a text box that will allow me to edit my comment
 
 ### Delete comment
 
